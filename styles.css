@@ -18,6 +18,7 @@ body {
     justify-content: center;
     align-items: center;
     flex-direction: column;
+    margin-top:20px;
 }
 
 .input-container {
@@ -56,10 +57,10 @@ body {
 ul {
     width: 100%;
     max-width: 450px;
-    display: flex;
+    /* display: flex;
     justify-content: center;
     align-items: center;
-    flex-direction: column;
+    flex-direction: column; */
 }
 
 ul li {
@@ -70,5 +71,30 @@ ul li {
     padding:6px 12px;
     border-radius:8px;
     background-color: #ffffff;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    transition: background-color 0.5s;
+}
+ul li p{
+    flex-grow: 1;
+}
 
+ul li:hover{
+    background-color: #cbcaca;
+}
+.btn{
+    border:none;
+    outline:none;
+    font-size:16px;
+    background: none;
+    font-weight: 600;
+    cursor:pointer;
+    padding:8px;
+}
+.del{
+    color:#ff0000;
+}
+.edit{
+    color:#008000;
 }
